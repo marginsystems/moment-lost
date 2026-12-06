@@ -49,3 +49,7 @@ In order to run the game locally or hack on it, clone this repo and run:
 
     $ npm install
     $ npm run dev
+
+## Open Web Arcade build
+
+This fork is hosted at https://openwebarcade.com/games/a-moment-lost-in-time. Original game and code by Michał Budzyński and Stanisław Małolepszy (piesku), ISC licensed (see LICENSE). The `owa/` folder is the static build used there, with relative paths and no outside requests; `build-owa.sh` recreates it.
